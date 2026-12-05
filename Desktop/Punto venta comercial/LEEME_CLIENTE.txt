@@ -1,0 +1,79 @@
+﻿PUNTO DE VENTA - VERSIÓN DEMO
+Desarrollado por RamSoftware
+==========================================================
+
+¡Gracias por probar nuestro sistema!
+Esta es una demostración para que conozcas cómo funciona un punto de
+venta hecho a la medida de tu negocio.
+
+
+CÓMO EMPEZAR
+------------
+1. Haz doble clic en  PuntoVentaDemo.exe
+   (la primera vez puede tardar unos segundos en abrir).
+2. Inicia sesión con alguno de estos usuarios de prueba:
+
+      Administrador ..... usuario: admin      contraseña: admin123
+      Cajero ............ usuario: cajero     contraseña: demo123
+
+No necesitas instalar nada ni tener internet.
+
+
+QUÉ PUEDES PROBAR
+-----------------
+ - Punto de venta: busca productos, arma el carrito, cobra en efectivo,
+   tarjeta o transferencia y genera el ticket.
+ - Panel de control y reportes: ventas, ganancias y productos más vendidos.
+ - Inventario y entradas: productos, existencias y alertas de stock bajo.
+ - Apertura y corte de caja.
+ - Cobro mixto: paga una parte en efectivo y otra con tarjeta o transferencia.
+ - Devoluciones y cancelación de ventas (en Ventas > Ver detalle, con el usuario administrador).
+ - Cambio de vales.
+
+La demo ya trae productos, ventas y cortes de ejemplo de los últimos 30
+días para que veas los reportes con información. Todos los datos son
+ficticios.
+
+
+LÍMITES DE LA DEMO
+------------------
+ - Dura 7 días desde la primera vez que la abres.
+ - Permite registrar 40 ventas de prueba.
+ - Al terminar el tiempo o las 40 ventas, el sistema se bloquea.
+
+En el menú de la izquierda puedes ver cuántos días y ventas te quedan.
+
+
+NO DISPONIBLE EN LA DEMO
+------------------------
+ - Exportar a Excel.
+ - Seguridad y usuarios (crear usuarios, permisos, contraseñas y respaldos).
+
+Estas funciones sí están en la versión completa.
+
+
+PREGUNTAS FRECUENTES
+--------------------
+¿Dónde se guardan los datos?
+  En tu computadora, en la carpeta  PuntoVentaDemo  dentro de tu usuario
+  de Windows. No se envía nada por internet.
+
+¿Windows muestra "Windows protegió su PC"?
+  Es normal en programas nuevos. Elige "Más información" y luego
+  "Ejecutar de todos modos".
+
+¿Cómo lo cierro o lo borro?
+  Cierra la ventana normalmente. Para eliminarlo, borra el archivo
+  PuntoVentaDemo.exe y la carpeta PuntoVentaDemo.
+
+¿Funciona en mi computadora?
+  Necesitas Windows 10 u 11 de 64 bits.
+
+
+¿TE GUSTÓ? ¡HAGÁMOSLO A TU MEDIDA!
+-----------------------------------
+Adaptamos el sistema a tu negocio: tus productos, tu logo, tus reportes
+y las funciones que necesites.
+
+Contacto:  [ESCRIBE AQUÍ TU WHATSAPP / CORREO]
+RamSoftware

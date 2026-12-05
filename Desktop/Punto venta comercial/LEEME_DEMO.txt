@@ -1,0 +1,38 @@
+PUNTO DE VENTA - VERSION DEMO
+=============================
+
+Usuarios de prueba
+  Administrador:  admin / admin123
+  Cajero:         cajero / demo123
+
+Limites de la demo
+  - Dura 7 dias desde la primera vez que se abre. Despues ya no deja iniciar sesion.
+  - Permite registrar solo 40 ventas. Al llegar a 40, el punto de venta se bloquea.
+  - El contador queda guardado en  C:\Users\<usuario>\.pv_demo.json  (archivo oculto),
+    asi que borrar la carpeta PuntoVentaDemo NO reinicia los limites.
+  - Para cambiar los limites o el mensaje de contacto, edita al inicio del bloque
+    "LIMITES DE LA DEMO" en main_demo.py: DEMO_DIAS, DEMO_MAX_VENTAS, DEMO_CONTACTO.
+
+Funciones bloqueadas
+  - Exportar a Excel (inventario y reportes).
+  - Seguridad y usuarios (no se pueden crear usuarios ni cambiar contrasenas).
+  - Respaldos y restauracion.
+
+Como ejecutarlo
+  1) pip install customtkinter pillow
+  2) python main_demo.py
+
+Para PREPARAR una demo nueva en tu PC (uso privado, no se lo digas al cliente)
+  python main_demo.py --reset
+  Borra los datos de la demo Y reinicia los 7 dias / 40 ventas.
+
+Como convertirlo en .exe para enviarlo a clientes
+  pip install pyinstaller
+  pyinstaller --noconsole --onefile --name PuntoVentaDemo main_demo.py
+  Entrega solo el .exe (nunca main_demo.py: ahi se pueden editar los limites).
+
+Notas
+  - Guarda sus datos en la carpeta  PuntoVentaDemo  dentro del usuario de Windows.
+    NO toca C:\PapeleriaAnny.
+  - Incluye 38 productos, 30 dias de ventas, cortes de caja, vales y entradas de ejemplo.
+  - Si quieres poner tu logo, coloca logo.png junto al programa (o usa --add-data en PyInstaller).
